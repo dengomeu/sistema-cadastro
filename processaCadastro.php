@@ -22,11 +22,11 @@
         $salario =$_POST['salario'];
         $experiencia =$_POST['experiencia'];
 
-        echo "<p><strong>Nome Completo:</strong> " . $nome . "</p>";
+        echo "<p><strong>Nome completo:</strong> " . $nome . "</p>";
         echo "<p><strong>Idade:</strong> " . $idade . " anos</p>";
         echo "<p><strong>Profissão:</strong> " . $profissao . "</p>";
-        echo "<p><strong>Salário Pretendido:</strong> R$ " . $salario . "</p>";
-        echo "<p><strong>Experiência Anterior:</strong> <br>" . $experiencia . "</p>";
+        echo "<p><strong>Salário pretendido:</strong> R$ " . $salario . "</p>";
+        echo "<p><strong>Experiência anterior:</strong> <br>" . $experiencia . "</p>";
         
         echo "<hr style='border: 1px solid #eee; margin: 20px 0;'>";
 
